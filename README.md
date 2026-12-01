@@ -34,7 +34,7 @@ I’m Frenz, from Tacloban City, Leyte, now studying in Cebu. When I think I’v
 
 </details>
 
-<details>
+<details open>
 <summary><strong>Tech stack by project area</strong></summary>
 
 <img src="https://skillicons.dev/icons?i=python,c,php,js,ts,react,nodejs,postgres,selenium,git&amp;perline=10" alt="Python, C, PHP, JavaScript, TypeScript, React, Node.js, PostgreSQL, Selenium and Git" width="420">
