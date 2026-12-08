@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center"><a href="#games">Games</a> &nbsp;·&nbsp; <a href="#selected-projects">Software</a> &nbsp;·&nbsp; <a href="#off-the-clock">Off the clock</a> &nbsp;·&nbsp; <a href="#binisaya-calibrated-similaritya-cebuano-parameterized-editex-and-syllable-stress-pipeline-for-confusable-drug-name-detection">Research</a></p>
-<p align="center"><img src="https://komarev.com/ghpvc/?username=frenxpog1&label=Profile%20Views&color=007BFF&style=flat-square" alt="Profile views"></p>
+
 
 I’m Frenz, from Tacloban City, Leyte, now studying in Cebu. When I think I’ve figured something out, I try it on the smallest example I can find. Then I look for one that breaks it.
 
@@ -83,3 +83,4 @@ At the poster snapshot, reviewers had recorded **27,860 of 60,000 expected judgm
 [See the denominators and revision questions](https://github.com/frenxpog1/Binisaya-Calibrated-Similarity#worked-example-from-the-poster)
 
 </details>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=frenxpog1&label=Profile%20Views&color=007BFF&style=flat-square" alt="Profile views"></p>
