@@ -6,7 +6,7 @@
 <p align="center"><a href="#games">Games</a> &nbsp;·&nbsp; <a href="#selected-projects">Software</a> &nbsp;·&nbsp; <a href="#off-the-clock">Off the clock</a> &nbsp;·&nbsp; <a href="#binisaya-calibrated-similaritya-cebuano-parameterized-editex-and-syllable-stress-pipeline-for-confusable-drug-name-detection">Research</a></p>
 
 
-I’m Frenz, from Tacloban City, Leyte, now studying in Cebu. When I think I’ve figured something out, I try it on the smallest example I can find. Then I look for one that breaks it.
+Hey, Im Frenz, a CS student. When I think I’ve figured something out, I try it on the smallest example I can find. Then I look for one that breaks it.
 
 ## Games
 
